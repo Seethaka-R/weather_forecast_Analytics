@@ -1,0 +1,30 @@
+=== CURRENT WEATHER ===
+Field,Value
+City,London
+Country,GB
+Temperature,12.3
+Feels Like,9.8
+Temp Min,9.0
+Temp Max,14.5
+Humidity,76
+Pressure,1013
+Wind Speed,5.1
+Wind Degree,180
+Visibility,8
+Condition,Clouds
+Description,Overcast Clouds
+Clouds,95
+Rain 1H,0.5
+Timestamp,2025-06-15 10:00:00
+
+=== 5-DAY FORECAST ===
+date,day_name,temp_min,temp_max,temp_avg,humidity,wind_speed,condition,rain_mm
+2025-06-15,Sunday,9,14,12,76,5.1,Clouds,0.5
+2025-06-16,Monday,8,13,10,82,6.5,Rain,4.0
+2025-06-17,Tuesday,7,12,10,80,7.0,Rain,6.5
+2025-06-18,Wednesday,10,15,13,70,4.5,Clouds,0.0
+2025-06-19,Thursday,11,16,14,65,4.0,Clear,0.0
+
+=== ACTIVE ALERTS ===
+Type,Severity,Message
+RAIN,LOW,"Rain expected on: Monday, Tuesday. Carry an umbrella."

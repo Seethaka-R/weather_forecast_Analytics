@@ -1,0 +1,26 @@
+# ─── Weather Forecast & Alert Application ───────────────────
+# requirements.txt
+# Install with: pip install -r requirements.txt
+
+# Core HTTP & API
+requests==2.31.0
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Data processing
+pandas==2.1.0
+numpy==1.25.2
+
+# Visualization
+matplotlib==3.8.0
+plotly==5.17.0
+
+# Optional: Streamlit Dashboard
+streamlit==1.27.2
+
+# Optional: Email alerts
+# secure-smtplib is built into Python standard library
+
+# Development tools
+ipython==8.15.0

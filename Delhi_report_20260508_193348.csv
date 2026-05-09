@@ -1,0 +1,32 @@
+=== CURRENT WEATHER ===
+Field,Value
+City,Delhi
+Country,IN
+Temperature,42.8
+Feels Like,46.5
+Temp Min,38.0
+Temp Max,44.2
+Humidity,22
+Pressure,994
+Wind Speed,12.5
+Wind Degree,290
+Visibility,4
+Condition,Haze
+Description,Haze With Dust
+Clouds,10
+Rain 1H,0
+Timestamp,2025-06-15 14:30:00
+
+=== 5-DAY FORECAST ===
+date,day_name,temp_min,temp_max,temp_avg,humidity,wind_speed,condition,rain_mm
+2025-06-15,Sunday,38,44,41,22,12.5,Haze,0
+2025-06-16,Monday,37,45,41,18,15.0,Clear,0
+2025-06-17,Tuesday,35,43,39,30,10.2,Clouds,1.0
+2025-06-18,Wednesday,33,40,37,45,8.0,Rain,5.5
+2025-06-19,Thursday,32,39,35,55,7.5,Rain,10.0
+
+=== ACTIVE ALERTS ===
+Type,Severity,Message
+HEAT,EXTREME,"High temperature alert: 42.8°C (threshold: 38.0°C). Stay hydrated, avoid outdoor exposure."
+RAIN,LOW,"Rain expected on: Wednesday, Thursday. Carry an umbrella."
+HEAT,MODERATE,"Heat wave expected on: Sunday, Monday, Tuesday, Wednesday, Thursday. Plan outdoor activities early morning."
